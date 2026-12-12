@@ -2,7 +2,7 @@
 """Write the dying-phone entry to /output/entry.txt."""
 from pathlib import Path
 
-ENTRY_TEXT = "At 1% my phone died on my 'omw'; my mom called the landline, and I answered tired and nineteen ninety-one."
+ENTRY_TEXT = "At 1% my phone died mid-\"omw\"; mom rang the landline and I answered like it was still 1995."
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
